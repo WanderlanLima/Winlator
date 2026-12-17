@@ -361,7 +361,7 @@ configurations.configureEach {
 // Robolectric fetches its Android SDK image at test runtime outside Gradle's Maven resolver.
 // Use the Maven Central canonical host instead of the default repo1.maven.org endpoint.
 tasks.withType(Test).configureEach {
-    systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+    systemProperty 'robolectric.dependency.repo.url', 'https://maven-central.storage-download.googleapis.com/maven2'
     testLogging {
         events 'failed'
         exceptionFormat 'full'
