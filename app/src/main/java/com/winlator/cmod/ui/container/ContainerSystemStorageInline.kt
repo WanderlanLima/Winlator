@@ -266,7 +266,6 @@ internal fun ContainerStorageInline(containerId: Int, callbacks: ContainerInline
             container.saveData()
             callbacks.onSaved()
         }
-        }
     }
 }
 
